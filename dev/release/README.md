@@ -239,6 +239,11 @@ Create the source release tarball:
 ./dev/release/release-tarball.sh 53.0.0 1
 ```
 
+### Update the DataFusion Download Page
+
+Open a pull request against `apache/datafusion` replacing the `datafusion-python` entry in `docs/source/download.md` with the new release's source, `.asc`, and `.sha512` links (using `https://www.apache.org/dyn/closer.lua/` `https://www.apache.org/dyn/closer.lua/` for the source archive as required by ASF download page rules, and `https://downloads.apache.org/` `https://downloads.apache.org/` for the `.asc` and `.sha512` files).
+
+
 ### Publishing Rust Crate to crates.io
 
 Some projects depend on the Rust crate directly, so we publish this to crates.io
